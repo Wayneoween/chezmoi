@@ -42,10 +42,6 @@ brew "awscli"
 brew "awscurl"
 # Text-based UI library
 brew "ncurses"
-# C library of Git core methods that is re-entrant and linkable
-brew "libgit2"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Parser generator
@@ -68,8 +64,6 @@ brew "chezmoi"
 brew "cloc"
 # Utility for connecting securely to your Cloud SQL instances
 brew "cloud-sql-proxy"
-# CLI tool for Cloudflare Workers
-brew "cloudflare-wrangler"
 # Cross-platform make
 brew "cmake"
 # Container runtimes on MacOS (and Linux) with minimal setup
@@ -104,6 +98,10 @@ brew "duf"
 brew "duff"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
+# C library of Git core methods that is re-entrant and linkable
+brew "libgit2"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
@@ -352,6 +350,8 @@ brew "wget"
 brew "wireguard-go"
 # Tools for the WireGuard secure network tunnel
 brew "wireguard-tools"
+# CLI tool for Cloudflare Workers
+brew "wrangler"
 # Bring your favorite shell wherever you go through the ssh
 brew "xxh"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
@@ -466,6 +466,8 @@ cask "spotify"
 cask "stats"
 # Video game digital distribution service
 cask "steam"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Customizable email client
 cask "thunderbird"
 # Local-first AI token usage tracker menu bar app
