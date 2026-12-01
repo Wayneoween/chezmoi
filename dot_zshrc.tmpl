@@ -109,6 +109,8 @@ if [ -f ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
   source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 fi
 
+export DO_NOT_TRACK=1
+
 typeset -U path PATH
 # GOPATH and GOBIN come from ~/.zshenv
 path=("$GOBIN" $path)
