@@ -92,7 +92,7 @@ return {
       require("mini.bufremove").setup()
       require("mini.pick").setup()
       require("mini.extra").setup()
-      require("mini.files").setup()
+      require("mini.files").setup { mappings = { go_in_plus = "<CR>" } } -- Enter: open dir, or open file and close
       vim.ui.select = MiniPick.ui_select
     end,
   },
