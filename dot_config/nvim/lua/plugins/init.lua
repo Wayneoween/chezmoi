@@ -245,6 +245,8 @@ return {
       end)
     end,
   },
+  -- Not in mason: lazy clones the repo only to `go install` it on install/update.
+  { "xiantang/kustomize-ls", build = "go install ./cmd/kustomize-ls" },
   {
     "neovim/nvim-lspconfig",
     event = { "BufReadPre", "BufNewFile" },

@@ -24,6 +24,25 @@ if vim.fn.executable "vacuum" == 1 then
   table.insert(servers, "vacuum")
 end
 
+-- kustomize-ls isn't in mason or lspconfig; lazy.nvim builds it (see plugins/init.lua)
+if vim.fn.executable "kustomize-ls" == 1 then
+  vim.lsp.config("kustomize_ls", {
+    cmd = { "kustomize-ls" },
+    filetypes = { "yaml" },
+    -- kustomization files always attach; other YAML only inside a git repo
+    root_dir = function(bufnr, on_dir)
+      local fname = vim.api.nvim_buf_get_name(bufnr)
+      local root = vim.fs.root(bufnr, { ".git" })
+      if vim.list_contains({ "kustomization.yaml", "kustomization.yml", "Kustomization" }, vim.fs.basename(fname)) then
+        on_dir(root or vim.fs.dirname(fname))
+      elseif root then
+        on_dir(root)
+      end
+    end,
+  })
+  table.insert(servers, "kustomize_ls")
+end
+
 vim.lsp.config("lua_ls", {
   settings = {
     Lua = {
