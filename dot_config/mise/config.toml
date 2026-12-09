@@ -1,7 +1,7 @@
 [tools]
 "github:pgsty/mc" = "RELEASE.2026-12-07T07-00-00Z"
 "pipx:jc" = "1.26.3"
-claude = "2.1.340"
+claude = "2.1.341"
 codex = "0.175.0"
 ctop = "0.7.7"
 delta = "0.23.0"
