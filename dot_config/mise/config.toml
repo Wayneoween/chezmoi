@@ -5,7 +5,7 @@ claude = "2.1.341"
 codex = "0.175.0"
 ctop = "0.7.7"
 delta = "0.23.0"
-flux2 = "2.10.1"
+flux2 = "2.10.2"
 fzf = "0.75.0"
 gh = "2.106.1"
 glab = "1.138.0"
@@ -27,7 +27,7 @@ ripgrep = "16.0.0"
 rust = "1.100.1"
 terragrunt = "1.2.4"
 tree-sitter = "0.27.2"
-uv = "0.13.13"
+uv = "0.13.14"
 
 [settings]
 idiomatic_version_file_enable_tools = ["python"]
