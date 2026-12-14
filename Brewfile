@@ -112,6 +112,12 @@ brew "sdl2-compat"
 brew "x265"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Terminal multiplexer
+brew "tmux"
+# Orchestration-builder SDK for multi-agent coding workflows
+brew "gascity"
 # GNU awk utility
 brew "gawk"
 # GNU compiler collection
@@ -148,8 +154,6 @@ brew "goaccess"
 brew "gpgme"
 # Ping, but with a graph
 brew "gping"
-# Graph visualization software from AT&T and Bell Labs
-brew "graphviz"
 # GNU grep, egrep and fgrep
 brew "grep"
 # Command-line tool for generating regular expressions
@@ -192,8 +196,6 @@ brew "irssi"
 brew "jc"
 # JSON diff and patch
 brew "jd"
-# Lightweight and flexible command-line JSON processor
-brew "jq"
 # JSON parser and validator with a CLI
 brew "jsonlint"
 # Kubernetes CLI To Manage Your Clusters In Style!
@@ -330,8 +332,6 @@ brew "telnet"
 brew "tig"
 # Official tldr client written in Rust
 brew "tlrc"
-# Terminal multiplexer
-brew "tmux"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Parser generator tool
@@ -410,7 +410,9 @@ cask "deskpad"
 cask "dropbox"
 # Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Zed Mono patched with Nerd Fonts developer icons
 cask "font-zed-mono-nerd-font"
 # PDF reader
 cask "foxitreader"
@@ -466,8 +468,6 @@ cask "spotify"
 cask "stats"
 # Video game digital distribution service
 cask "steam"
-# Minimal GUI for AI code agents
-cask "t3-code"
 # Customizable email client
 cask "thunderbird"
 # Local-first AI token usage tracker menu bar app
