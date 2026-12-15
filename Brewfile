@@ -1,16 +1,8 @@
 tap "alesbrelih/gitlab-ci-ls"
-tap "charmbracelet/tap", trusted: true
-tap "derailed/popeye"
 tap "devenjarvis/tap"
-tap "fencesandbox/tap"
 tap "hashicorp/tap", trusted: true
 tap "hedhyw/main"
-tap "iamrohithrnair/tap"
-tap "immanuwell/droast", "https://github.com/immanuwell/homebrew-droast.git"
 tap "ivankovic/omnidiff"
-tap "janosmiko/tap"
-tap "nklmilojevic/sofka"
-tap "secureauthcorp/tap", "https://github.com/SecureAuthCorp/homebrew-tap.git", trusted: true
 tap "skyhook-io/tap"
 tap "vitorgalvao/tiny-scripts"
 tap "xiufengsun/tokentracker", "https://github.com/xiufengsun/homebrew-tokentracker.git", trusted: true
@@ -90,12 +82,16 @@ brew "docker-compose"
 brew "docuum"
 # Convert text between DOS, UNIX, and Mac formats
 brew "dos2unix"
+# Opinionated Dockerfile linter
+brew "droast"
 # Embeddable SQL OLAP Database Management System
 brew "duckdb"
 # Disk Usage/Free Utility - a better 'df' alternative
 brew "duf"
 # Quickly find duplicates in a set of files from the command-line
 brew "duff"
+# Terminal UI for Obsidian vaults, with a graph and an assistant
+brew "emeraldian"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
 # C library of Git core methods that is re-entrant and linkable
@@ -106,6 +102,8 @@ brew "openssl@3"
 brew "eza"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# Lightweight sandbox for commands with network and filesystem restrictions
+brew "fence"
 # SDL2 compatibility layer that uses SDL3 behind the scenes
 brew "sdl2-compat"
 # H.265/HEVC encoder
@@ -206,6 +204,8 @@ brew "kubecolor"
 brew "kubectx"
 # Lazier way to manage everything docker
 brew "lazydocker"
+# Terminal user interface for navigating and managing Kubernetes clusters
+brew "lfk"
 # Multi-format archive and compression library
 brew "libarchive"
 # Vulkan Header files and API registry
@@ -262,6 +262,8 @@ brew "pigz"
 brew "pinentry-mac"
 # Optimizer for PNG files
 brew "pngcrush"
+# Kubernetes cluster resource sanitizer
+brew "popeye"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
 # Object-relational database system
@@ -312,6 +314,8 @@ brew "skillspector"
 brew "sloccount"
 # Yet another network load monitor
 brew "slurm"
+# Kubernetes TUI, reimagined in Rust
+brew "sofka"
 # Data wrangler with jq-like query language
 brew "sq"
 # Add a public key to a remote machine's authorized_keys file
@@ -360,24 +364,12 @@ brew "yq"
 brew "zoxide"
 # Gitlab CI Language Server
 brew "alesbrelih/gitlab-ci-ls/gitlab-ci-ls", trusted: true
-# A Kubernetes Cluster sanitizer and linter!
-brew "derailed/popeye/popeye", trusted: true
-# Lightweight, container-free sandbox for running commands with network and filesystem restrictions
-brew "fencesandbox/tap/fence", trusted: true
 # Packer
 brew "hashicorp/tap/packer"
 # JSON Log Viewer tool.
 brew "hedhyw/main/jlv", trusted: true
-# Terminal UI for Obsidian vaults, with a graph and an assistant
-brew "iamrohithrnair/tap/emeraldian", trusted: true
-# Dockerfile linter with personality
-brew "immanuwell/droast/droast", trusted: true
 # Fast, robust, accurate content-aware diffing
 brew "ivankovic/omnidiff/omnidiff", trusted: true
-# Lightning Fast Kubernetes navigator - keyboard-focused TUI for managing K8s clusters
-brew "janosmiko/tap/lfk", trusted: true
-# Kubernetes TUI, reimagined in Rust
-brew "nklmilojevic/sofka/sofka", trusted: true
 # Modern Kubernetes visibility — topology, traffic, and Helm management
 brew "skyhook-io/tap/radar", trusted: true
 # Quickly repair outdated/broken Casks from homebrew-cask
