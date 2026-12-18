@@ -60,9 +60,6 @@ eval "$(starship init zsh)"
 # fzf loading
 eval "$(fzf --zsh)"
 
-# invoke zoxide
-[[ $commands[zoxide] ]] && eval "$(zoxide init zsh)"
-
 # gcloud
 GCLOUD_SDK_DIR="$(brew --prefix 2>/dev/null)/share/google-cloud-sdk"
 if [[ -f "$GCLOUD_SDK_DIR/path.zsh.inc" ]]; then
@@ -104,6 +101,8 @@ if [ -f ~/.zsh/wt/wt.zsh ]; then
 fi
 ### fzf keybindings (Ctrl-R history, Ctrl-T files, Alt-C cd)
 command -v fzf >/dev/null && source <(fzf --zsh)
+### zoxide - smarter cd (z foo, zi for fzf picker)
+(( $+commands[zoxide] )) && eval "$(zoxide init zsh)"
 ### zsh-syntax-highlight - must be last
 if [ -f ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
   source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
