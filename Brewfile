@@ -110,12 +110,6 @@ brew "sdl2-compat"
 brew "x265"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-# Lightweight and flexible command-line JSON processor
-brew "jq"
-# Terminal multiplexer
-brew "tmux"
-# Orchestration-builder SDK for multi-agent coding workflows
-brew "gascity"
 # GNU awk utility
 brew "gawk"
 # GNU compiler collection
@@ -194,6 +188,8 @@ brew "irssi"
 brew "jc"
 # JSON diff and patch
 brew "jd"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
 # JSON parser and validator with a CLI
 brew "jsonlint"
 # Kubernetes CLI To Manage Your Clusters In Style!
@@ -336,6 +332,8 @@ brew "telnet"
 brew "tig"
 # Official tldr client written in Rust
 brew "tlrc"
+# Terminal multiplexer
+brew "tmux"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Parser generator tool
