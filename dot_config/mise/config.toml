@@ -1,6 +1,6 @@
 [tools]
 "github:pgsty/mc" = "RELEASE.2026-12-16T00-00-00Z"
-"pipx:jc" = "1.26.3"
+"pipx:jc" = "1.27.0"
 claude = "2.1.357"
 codex = "0.180.0"
 ctop = "0.7.7"
