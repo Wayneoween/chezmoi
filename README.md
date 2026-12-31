@@ -35,17 +35,34 @@ The remote path scp's the script over, installs chezmoi there, applies the repo,
 
 ## Adding skills
 
-Agent skills live in `~/.agents/skills`, installed with `npx skills`. They're
-gitignored by default so vendored or work-internal ones never get committed by
-accident. A freshly added skill won't show up in `git status` until you
-allowlist it in `.gitignore`:
+Agent skills live in `~/.agents/skills`. Most belong to `npx skills`. See
+[the public skill list](dot_agents/skill_list.md) for install and update commands.
+The lockfile stays local. Only vendor public skills here. Add each one to both
+allowlists so Git tracks the source and chezmoi installs it.
 
 ```
+# .gitignore
 !dot_agents/skills/<name>/
+# .chezmoiignore
+!.agents/skills/<name>
 ```
 
-The lockfile (`dot_skill-lock.json`) stays untracked too, so on a new machine you
-re-run `npx skills` to pull your set back rather than relying on this repo.
+### Updating Cloudflare's security-audit
+
+The repo includes [security-audit](https://github.com/cloudflare/security-audit-skill)
+and its MIT license. The pinned commit is in
+[`UPSTREAM`](dot_agents/skills/security-audit/UPSTREAM). From the repo root, run
+
+```sh
+./scripts/update-security-audit.sh
+git status --short --untracked-files=all -- dot_agents/skills/security-audit
+git diff -- dot_agents/skills/security-audit
+```
+
+The script fetches `main` by default. Pass a full commit SHA to select a revision.
+It requires Git, Bash and rsync, and only updates the source directory. Review
+the changes before your next apply, which can auto-commit and push. The two
+validator scripts use chezmoi's `executable_` prefix in the source tree.
 
 ## EurKey (optional)
 

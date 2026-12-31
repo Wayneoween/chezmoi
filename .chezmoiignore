@@ -1,6 +1,7 @@
 README.md
 LICENSE
 docs/
+scripts/
 Makefile
 install
 settings.json
@@ -39,5 +40,6 @@ run_once_after_00-install-mise-tools.sh
 # install commands for the public ones.
 .agents/skills/*
 !.agents/skills/anti-ai-writing-style
+!.agents/skills/security-audit
 !.agents/skills/simple-english
 .agents/.skill-lock.json
