@@ -1,3 +1,0 @@
-# macOS only (see .chezmoiignore): these tools come from the Brewfile instead
-[settings]
-disable_tools = ["zoxide"]
